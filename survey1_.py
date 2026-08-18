@@ -5,7 +5,7 @@ from groq import Groq
 #--------------------------------------------------------------------------------------------------
 
 st.set_page_config(
-    page_title="Digital Psychological Well-being Scale",
+    page_title="How Does Your Digital Life Affect You?",
     page_icon="🌿",
     layout="wide"
 )
@@ -173,7 +173,7 @@ div[data-testid="stDataFrame"] {
 
 st.markdown("""
 <div class="hero-card">
-    <h1>🌿 Digital Psychological Well-being Scale</h1>
+    <h1>🌿 How Does Your Digital Life Affect You?</h1>
     <p>Explore how your everyday digital habits connect with focus, sleep, emotions and daily balance.</p>
 </div>
 """, unsafe_allow_html=True)
